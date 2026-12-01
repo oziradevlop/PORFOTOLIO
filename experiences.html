@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OZISYNTAX_ | Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="portfolio-wrapper">
+    <!-- Navbar -->
+    <header class="navbar">
+      <a href="index.html" class="brand" id="brand-logo" data-value="OZISYNTAX">
+        <span class="brand-text">OZISYNTAX</span><span class="brand-cursor">_</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">01/HOME</a>
+        <a href="project.html">02/PROJECT</a>
+        <a href="about.html">03/ABOUT</a>
+        <a href="experiences.html" class="active">04/EXPERIENCES</a>
+      </nav>
+
+      <button type="button" class="btn btn-lime open-terminal">RUN_CODE</button>
+    </header>
+
+    <!-- Experiences Section -->
+    <section class="page-section exp-page">
+      <div class="devfolio-bar compact reveal-up delay-1">
+        <span class="devfolio-label">04 // EXECUTION_LOG</span>
+        <span class="devfolio-line"></span>
+        <span class="devfolio-clock">
+          TOTAL_RECORDS: <span id="exp-count">04</span>
+        </span>
+      </div>
+
+      <div class="project-header reveal-up delay-2">
+        <div class="project-heading">
+          <h1 class="page-title">
+            <span class="title-white">TRACK</span>
+            <span class="title-cyan">RECORD<span class="blink-cursor">_</span></span>
+          </h1>
+          <p class="project-lead">
+            Riwayat pendidikan, pengalaman teknis lapangan, pengembangan proyek, dan kontribusi organisasi.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter Kategori Pengalaman">
+          <button type="button" class="filter-btn active" data-filter="all">ALL</button>
+          <button type="button" class="filter-btn" data-filter="technical">TECHNICAL</button>
+          <button type="button" class="filter-btn" data-filter="academic">ACADEMIC</button>
+          <button type="button" class="filter-btn" data-filter="organization">ORGANIZATION</button>
+        </div>
+      </div>
+
+      <div class="exp-list reveal-up delay-3" id="exp-list">
+        <!-- Item 01 -->
+        <article class="exp-item" data-category="technical">
+          <div class="exp-period">
+            <span class="exp-year">2025 — PRESENT</span>
+            <span class="exp-type">TECHNICAL</span>
+          </div>
+
+          <div class="exp-content">
+            <div class="exp-top">
+              <h2 class="exp-role">Freelance Full-Stack Web Developer</h2>
+              <span class="exp-org">Independent // Garut</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Merancang dan membangun aplikasi kasir berbasis web serta sistem manajemen stok untuk pelaku UMKM lokal.</li>
+              <li>Mengoptimalkan struktur antarmuka responsif dan efisiensi kueri database MySQL untuk mempercepat transaksi harian.</li>
+            </ul>
+            <div class="card-stack">
+              <span>[HTML/CSS]</span>
+              <span>[JAVASCRIPT]</span>
+              <span>[PHP]</span>
+              <span>[MYSQL]</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 02 -->
+        <article class="exp-item" data-category="academic">
+          <div class="exp-period">
+            <span class="exp-year">2024 — PRESENT</span>
+            <span class="exp-type">ACADEMIC</span>
+          </div>
+
+          <div class="exp-content">
+            <div class="exp-top">
+              <h2 class="exp-role">Mahasiswa Fakultas Komunikasi dan Informasi</h2>
+              <span class="exp-org">Universitas Garut (UNIGA)</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Mendalami pengembangan sistem informasi, arsitektur jaringan komputer, serta manajemen informasi digital.</li>
+              <li>Aktif mengembangkan proyek praktikum berbasis pemrograman web dan otomasi sistem.</li>
+            </ul>
+            <div class="card-stack">
+              <span>[INFORMATION_SYSTEMS]</span>
+              <span>[WEB_ENGINEERING]</span>
+              <span>[NETWORKING]</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 03 -->
+        <article class="exp-item" data-category="technical">
+          <div class="exp-period">
+            <span class="exp-year">2024 — 2025</span>
+            <span class="exp-type">TECHNICAL</span>
+          </div>
+
+          <div class="exp-content">
+            <div class="exp-top">
+              <h2 class="exp-role">IT Support &amp; Troubleshooting Technician</h2>
+              <span class="exp-org">Technical Assistance &amp; Lab Support</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Melakukan diagnosa kerusakan perangkat keras, instalasi sistem operasi (Windows &amp; Linux), serta pemulihan sistem.</li>
+              <li>Menangani konfigurasi jaringan lokal (LAN/WLAN) dan pemeliharaan rutin perangkat komputer praktikum.</li>
+            </ul>
+            <div class="card-stack">
+              <span>[TROUBLESHOOTING]</span>
+              <span>[LINUX_CLI]</span>
+              <span>[HARDWARE]</span>
+              <span>[LAN_CONFIG]</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 04 -->
+        <article class="exp-item" data-category="organization">
+          <div class="exp-period">
+            <span class="exp-year">2024 — 2025</span>
+            <span class="exp-type">ORGANIZATION</span>
+          </div>
+
+          <div class="exp-content">
+            <div class="exp-top">
+              <h2 class="exp-role">Staf Divisi Media &amp; Teknologi</h2>
+              <span class="exp-org">Organisasi Mahasiswa FKI UNIGA</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Mengelola aset visual digital, sistem informasi publikasi kegiatan, dan dokumentasi teknis acara kampus.</li>
+              <li>Berkoordinasi dengan tim panitia dalam menyiapkan kebutuhan perangkat lunak dan teknis selama seminar berlangsung.</li>
+            </ul>
+            <div class="card-stack">
+              <span>[DIGITAL_MEDIA]</span>
+              <span>[UI_DESIGN]</span>
+              <span>[TECH_OPS]</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

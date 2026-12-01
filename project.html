@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OZISYNTAX_ | Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="portfolio-wrapper">
+    <!-- Navbar -->
+    <header class="navbar">
+      <a href="index.html" class="brand" id="brand-logo" data-value="OZISYNTAX">
+        <span class="brand-text">OZISYNTAX</span><span class="brand-cursor">_</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">01/HOME</a>
+        <a href="project.html" class="active">02/PROJECT</a>
+        <a href="about.html">03/ABOUT</a>
+        <a href="experiences.html">04/EXPERIENCES</a>
+      </nav>
+
+      <button type="button" class="btn btn-lime open-terminal">RUN_CODE</button>
+    </header>
+
+    <!-- Project Section -->
+    <section class="page-section project-page">
+      <div class="devfolio-bar compact reveal-up delay-1">
+        <span class="devfolio-label">02 // ARCHIVE_INDEX</span>
+        <span class="devfolio-line"></span>
+        <span class="devfolio-clock">
+          TOTAL_BUILDS: <span id="project-count">04</span>
+        </span>
+      </div>
+
+      <div class="project-header reveal-up delay-2">
+        <div class="project-heading">
+          <h1 class="page-title">
+            <span class="title-white">SELECTED</span>
+            <span class="title-cyan">WORKS<span class="blink-cursor">_</span></span>
+          </h1>
+          <p class="project-lead">
+            Kumpulan proyek pengembangan web, otomasi sistem, dan eksplorasi antarmuka digital.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter Kategori Proyek">
+          <button type="button" class="filter-btn active" data-filter="all">ALL</button>
+          <button type="button" class="filter-btn" data-filter="web_dev">WEB_DEV</button>
+          <button type="button" class="filter-btn" data-filter="it_system">IT_SYSTEM</button>
+          <button type="button" class="filter-btn" data-filter="ui_design">UI_DESIGN</button>
+        </div>
+      </div>
+
+      <div class="project-grid reveal-up delay-3" id="project-grid">
+        <!-- Kartu 01 -->
+        <article class="project-card" data-category="web_dev">
+          <div class="card-meta">
+            <span class="card-id">PRJ_01 // 2026</span>
+            <span class="card-status status-deployed">
+              <span class="dot"></span>DEPLOYED
+            </span>
+          </div>
+
+          <div class="card-thumb">
+            <div class="thumb-placeholder">
+              <span class="thumb-code">01 // WEB_APP</span>
+              <span class="thumb-res">16:9 PREVIEW</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <h2 class="card-title">Sistem Informasi Manajemen Lab</h2>
+            <p class="card-desc">
+              Aplikasi web untuk penjadwalan praktikum, peminjaman perangkat, dan pelaporan inventaris laboratorium kampus secara real-time.
+            </p>
+            <div class="card-stack">
+              <span>[HTML]</span>
+              <span>[CSS]</span>
+              <span>[JS]</span>
+              <span>[PHP]</span>
+              <span>[MYSQL]</span>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="https://github.com" target="_blank" rel="noopener" class="card-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>SOURCE_CODE</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="card-demo">
+              LIVE_DEMO <span>&#8599;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu 02 -->
+        <article class="project-card" data-category="it_system">
+          <div class="card-meta">
+            <span class="card-id">PRJ_02 // 2026</span>
+            <span class="card-status status-deployed">
+              <span class="dot"></span>DEPLOYED
+            </span>
+          </div>
+
+          <div class="card-thumb">
+            <div class="thumb-placeholder">
+              <span class="thumb-code">02 // IT_SYSTEM</span>
+              <span class="thumb-res">16:9 PREVIEW</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <h2 class="card-title">NetCheck Diagnostics Toolkit</h2>
+            <p class="card-desc">
+              Skrip pemantauan jaringan otomatis untuk mendeteksi latensi, status port layanan, dan log troubleshooting server lokal.
+            </p>
+            <div class="card-stack">
+              <span>[BASH]</span>
+              <span>[PYTHON]</span>
+              <span>[LINUX]</span>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="https://github.com" target="_blank" rel="noopener" class="card-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>SOURCE_CODE</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="card-demo">
+              DOCS <span>&#8599;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu 03 -->
+        <article class="project-card" data-category="ui_design">
+          <div class="card-meta">
+            <span class="card-id">PRJ_03 // 2025</span>
+            <span class="card-status status-progress">
+              <span class="dot"></span>IN_PROGRESS
+            </span>
+          </div>
+
+          <div class="card-thumb">
+            <div class="thumb-placeholder">
+              <span class="thumb-code">03 // UI_DESIGN</span>
+              <span class="thumb-res">16:9 PREVIEW</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <h2 class="card-title">OZISYNTAX_ Design System</h2>
+            <p class="card-desc">
+              Sistem komponen antarmuka dark-mode dengan palet neon cyan-lime, tipografi monospace, dan komponen modular responsif.
+            </p>
+            <div class="card-stack">
+              <span>[FIGMA]</span>
+              <span>[CSS3]</span>
+              <span>[TOKENS]</span>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="https://github.com" target="_blank" rel="noopener" class="card-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>SOURCE_CODE</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="card-demo">
+              PREVIEW <span>&#8599;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu 04 -->
+        <article class="project-card" data-category="web_dev">
+          <div class="card-meta">
+            <span class="card-id">PRJ_04 // 2025</span>
+            <span class="card-status status-deployed">
+              <span class="dot"></span>DEPLOYED
+            </span>
+          </div>
+
+          <div class="card-thumb">
+            <div class="thumb-placeholder">
+              <span class="thumb-code">04 // WEB_APP</span>
+              <span class="thumb-res">16:9 PREVIEW</span>
+            </div>
+          </div>
+
+          <div class="card-body">
+            <h2 class="card-title">Dashboard Kasir &amp; Stok UMKM</h2>
+            <p class="card-desc">
+              Platform kasir ringan berbasis browser dengan pencatatan transaksi harian, peringatan stok menipis, dan ekspor laporan CSV.
+            </p>
+            <div class="card-stack">
+              <span>[HTML]</span>
+              <span>[JS]</span>
+              <span>[NODE.JS]</span>
+              <span>[REST_API]</span>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <a href="https://github.com" target="_blank" rel="noopener" class="card-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>SOURCE_CODE</span>
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="card-demo">
+              LIVE_DEMO <span>&#8599;</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
